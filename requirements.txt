@@ -1,0 +1,18 @@
+# Deep learning
+tensorflow
+torch
+torchvision
+
+# Computer vision
+opencv-python
+scikit-image
+Pillow
+
+# Machine learning
+scikit-learn
+joblib
+
+# Numerical processing and visualization
+numpy
+matplotlib
+tqdm

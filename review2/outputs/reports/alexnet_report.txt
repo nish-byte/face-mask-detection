@@ -1,0 +1,16 @@
+AlexNet Evaluation Report
+=========================
+
+Accuracy: 98.93%
+Precision: 98.35%
+Recall: 99.50%
+F1-Score: 98.92%
+
+              precision    recall  f1-score   support
+
+        Mask     0.9951    0.9838    0.9894       616
+     No Mask     0.9835    0.9950    0.9892       600
+
+    accuracy                         0.9893      1216
+   macro avg     0.9893    0.9894    0.9893      1216
+weighted avg     0.9894    0.9893    0.9893      1216

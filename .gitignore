@@ -1,0 +1,47 @@
+# Ignore everything by default
+*
+!*/
+
+# Source code and documentation
+!*.py
+!*.md
+!*.txt
+!*.csv
+!*.ipynb
+!*.yaml
+!*.yml
+!LICENSE*
+!.gitignore
+
+# Python environments
+**/venv/
+**/.venv/
+**/__pycache__/
+**/.ipynb_checkpoints/
+
+# Datasets and generated features
+**/dataset/
+**/features/
+**/models/
+
+# Trained model artifacts
+*.pth
+*.pt
+*.pkl
+*.h5
+*.keras
+*.npy
+*.npz
+*.onnx
+
+# Sensitive files
+**/.env
+**/.env.*
+**/*credentials*
+**/*.pem
+**/*.key
+
+# IDE and operating system files
+**/.idea/
+**/.vscode/
+.DS_Store

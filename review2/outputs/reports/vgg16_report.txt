@@ -1,0 +1,22 @@
+VGG16 - Face Mask Detection
+Validation Dataset Evaluation
+=============================================
+
+Accuracy  : 99.75%
+Precision : 99.76%
+Recall    : 99.75%
+F1-Score  : 99.75%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        Mask     0.9952    1.0000    0.9976       616
+     No Mask     1.0000    0.9950    0.9975       600
+
+    accuracy                         0.9975      1216
+   macro avg     0.9976    0.9975    0.9975      1216
+weighted avg     0.9975    0.9975    0.9975      1216
+
+Confusion Matrix:
+[[616   0]
+ [  3 597]]
